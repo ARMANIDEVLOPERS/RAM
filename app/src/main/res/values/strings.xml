@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Serpent 3D</string>
+    <string name="mode_arena">3D Arena</string>
+    <string name="mode_cube">Cube 3D</string>
+    <string name="speed_chill">Chill</string>
+    <string name="speed_arcade">Arcade</string>
+    <string name="speed_hyper">Hyper</string>
+    <string name="action_play">Start Game</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_restart">Play Again</string>
+    <string name="action_pause">Pause game</string>
+    <string name="action_settings">Game settings</string>
+    <string name="action_camera_reset">Reset camera angle</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_length">LENGTH</string>
+    <string name="label_altitude">LEVEL Y</string>
+    <string name="label_new_record">NEW RECORD</string>
+    <string name="title_paused">Paused</string>
+    <string name="title_game_over">Collision</string>
+    <string name="title_settings">Arena Settings</string>
+    <string name="cd_move_up">Move forward</string>
+    <string name="cd_move_down">Move backward</string>
+    <string name="cd_move_left">Move left</string>
+    <string name="cd_move_right">Move right</string>
+    <string name="cd_ascend">Ascend up</string>
+    <string name="cd_descend">Descend down</string>
+</resources>

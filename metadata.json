@@ -1,0 +1,6 @@
+{
+  "name": "Serpent 3D",
+  "description": "A tactile 3D arcade snake game with perspective arena and full 3-axis cube modes, orbital camera controls, and dynamic lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
